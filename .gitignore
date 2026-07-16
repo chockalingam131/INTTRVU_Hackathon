@@ -1,6 +1,2 @@
 /.kiro
-/.pytest_cache
-/.venv
-/agents
 /requirements.txt
-/__pycache__
